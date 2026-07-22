@@ -1,0 +1,19 @@
+# Even or Odd Checker Program
+
+# Defining a reusable function
+def check_even_odd(number):
+    if number % 2 == 0:
+        return f"{number} is an EVEN number."
+    else:
+        return f"{number} is an ODD number."
+
+print("=== Even/Odd Checker ===")
+try:
+    user_num = int(input("Enter an integer to check: "))
+    # Calling the function and printing the returned string
+    result_message = check_even_odd(user_num)
+    print(result_message)
+except ValueError:
+    print("Error: Please enter a valid whole number integer.")
+
+ 
