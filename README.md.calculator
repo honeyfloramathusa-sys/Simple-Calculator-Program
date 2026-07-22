@@ -1,0 +1,29 @@
+
+
+# Simple Calculator Program
+
+print("=== Simple Calculator ===")
+# Taking user input for numbers and converting them to float
+num1 = float(input("Enter first number: "))
+operator = input("Enter operator (+, -, *, /): ")
+num2 = float(input("Enter second number: "))
+
+# Conditional statements to perform arithmetic operations
+if operator == "+":
+    result = num1 + num2
+    print(f"Result: {num1} + {num2} = {result}")
+elif operator == "-":
+    result = num1 - num2
+    print(f"Result: {num1} - {num2} = {result}")
+elif operator == "*":
+    result = num1 * num2
+    print(f"Result: {num1} * {num2} = {result}")
+elif operator == "/":
+    # Checking for division by zero error
+    if num2 == 0:
+        print("Error! Division by zero is not allowed.")
+    else:
+        result = num1 / num2
+        print(f"Result: {num1} / {num2} = {result}")
+else:
+    print("Invalid operator entered.") 
